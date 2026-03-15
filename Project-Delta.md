@@ -1,6 +1,8 @@
 Project Delta is going to be a reimplementation of the older COD's mod tools.
 
-COD2/COD4/COD5 in 64 bit.
+COD2/COD4/COD5 in 64 bit made entirely in QT, has moveable widgets etc.
+
+There is no code from the COD4/COD5 etc radiant that is being used here, its all built from the ground up. It is not a hook to the COD radiants, its a stand alone map editor which will also likely support other games as well such as doom etc.
 
 Everything is clean room. Still a lot of progress to go, still will be months down the road to implement all the functionality of the BO3 Radiant.
 
